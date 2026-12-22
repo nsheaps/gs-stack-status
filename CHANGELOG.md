@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.27](https://github.com/nsheaps/gs-stack-status/compare/v0.3.26...v0.3.27) (2026-12-22)
+
+### Maintenance
+
+* **deps:** update dependency conventional-changelog-conventionalcommits to ^10.4.1 ([#43](https://github.com/nsheaps/gs-stack-status/issues/43)) ([ee3fc1c](https://github.com/nsheaps/gs-stack-status/commit/ee3fc1cb242c75b99a2e38175bbbce071984d1c5))
+* **deps:** update dependency release-it to ^21.1.1 ([#44](https://github.com/nsheaps/gs-stack-status/issues/44)) ([f99c539](https://github.com/nsheaps/gs-stack-status/commit/f99c53992b4e4a7cb4a5e4d4a32b2aab3a2f1431))
+* **deps:** update dependency release-it to ^21.1.2 ([#47](https://github.com/nsheaps/gs-stack-status/issues/47)) ([2009468](https://github.com/nsheaps/gs-stack-status/commit/20094689db500326e36f5cf7bdca8c5195bdb57b))
+* **deps:** update nsheaps/agents digest to c3a42cd ([#46](https://github.com/nsheaps/gs-stack-status/issues/46)) ([c6061ab](https://github.com/nsheaps/gs-stack-status/commit/c6061ab4d283706cf96c56ddd05d62bd47fb077a))
+* **deps:** update nsheaps/agents digest to dddb911 ([#45](https://github.com/nsheaps/gs-stack-status/issues/45)) ([1d0cd10](https://github.com/nsheaps/gs-stack-status/commit/1d0cd10d81a16358437c37f30ea46db188046eb5))
+* **deps:** update yarn to v4.19.0 ([#49](https://github.com/nsheaps/gs-stack-status/issues/49)) ([472fdc9](https://github.com/nsheaps/gs-stack-status/commit/472fdc97eb4c9080a4767549811ddc243d293966))
+
 ## [0.3.26](https://github.com/nsheaps/gs-stack-status/compare/v0.3.25...v0.3.26) (2026-10-29)
 
 ### Maintenance
