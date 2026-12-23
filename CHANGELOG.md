@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.28](https://github.com/nsheaps/gs-stack-status/compare/v0.3.27...v0.3.28) (2026-12-23)
+
+### Maintenance
+
+* **deps:** update dependency release-it to ^21.1.3 ([#50](https://github.com/nsheaps/gs-stack-status/issues/50)) ([0737de5](https://github.com/nsheaps/gs-stack-status/commit/0737de584840fff78742e27d6786963ed11a1aea))
+
 ## [0.3.27](https://github.com/nsheaps/gs-stack-status/compare/v0.3.26...v0.3.27) (2026-12-22)
 
 ### Maintenance
